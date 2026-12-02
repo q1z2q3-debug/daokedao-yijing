@@ -101,6 +101,7 @@ python3 scripts/build-site.py  # 阅读页 → docs/ 全站 + sitemap + robots +
 ## 七、许可
 
 [CC BY-NC-SA 4.0](LICENSE)：署名、非商业、相同方式共享。引用请注明书名与版本号（如「《润泽说 道可道之易传》v1.50.0」）。
+- 代码许可：本仓 `tools/`、`scripts/`、`app/` 内的构建代码与脚本采用 [MIT 许可](LICENSE-CODE)；正文内容、注释、译文、图版仍依根级 [CC BY-NC-SA 4.0](LICENSE)。
 
 ## 永久存档与引用
 
